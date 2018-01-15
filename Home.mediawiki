@@ -1,0 +1,4 @@
+Welcome to the rawstudio wiki!
+
+== How-To ==
+[Update Lens Database]
