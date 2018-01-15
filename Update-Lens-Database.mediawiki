@@ -1,0 +1,3 @@
+Lens-specific tools as vignetting and ca correction requires the lens to be identified. Lens identification is based on [[lensfun|http://lensfun.sourceforge.net/]].
+
+To manually update the lensfun database, simply issue '''sudo lensfun-update-data''' in a terminal.
