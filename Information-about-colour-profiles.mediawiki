@@ -2,7 +2,7 @@
 
 Rawstudio supports DCP and ICC profiles, but with the strongest focus on DCP profiles. DCP profiles have a series of advantages over ICC. If you are interested in a more detailed description, look here.
 
-== Adding more profiles ==
+= Adding more profiles =
 
 You can add your own profiles, by copying additional profiles into “(home)/.rawstudio/profiles“. You might have to tell your operating system to show hidden files, since a lot of operating systems doesn’t do that by default. Also the first time, you will have to create the “profiles” folder yourself.
 
@@ -12,7 +12,7 @@ All DCP profiles are matched to a specific camera, so you will only see the prof
 
 For non-RAW images, you should see “Embedded Profile” in the profile menu. This means that Rawstudio is using the embedded profile in the file to properly show the image.
 
-=== Where do I find DCP profiles? ===
+== Where do I find DCP profiles? ==
 
 We have included DCP profiles for more than 300 cameras. They are called “Simple” profiles, since they only contain a matrix for conversion to a standard colorspace – this is by far the most important part of the profile, and all values are from the dcraw, converted to DCP-files using dcpTool.
 
@@ -24,7 +24,7 @@ DCP profiles can be found or created by:
 ** Once installed, you can find the profiles in “\Documents and Settings\All Users\Application Data\Adobe\CameraRaw\CameraProfiles”. 
 ** Copy all of them to the folder above. Rawstudio will automatically match them to your camera.
 
-=== You can also: ===
+== You can also: ==
 
 * Download the Invariant versions of the Adobe profiles.
 * Use the Profile Editor Adobe has released (Windows/Mac) and create your own profiles.
