@@ -1,8 +1,8 @@
 Welcome to the rawstudio wiki!
 
 == FAQ ==
-[[LensToolsNotWorking|Corrections for Vignetting and CA control do not work]]
-[[Camera Profiles are missing]]
+* [[LensToolsNotWorking|Corrections for Vignetting and CA control do not work]]
+* [[CameraProfileMissing|Camera Profiles are missing]]
 
 == How-To ==
 [[Update Lens Database]]
