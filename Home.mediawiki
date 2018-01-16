@@ -1,8 +1,9 @@
 Welcome to the rawstudio wiki!
+== Information ==
+* [[Information about colour profiles]]
 
 == FAQ ==
 * [[LensToolsNotWorking|Corrections for Vignetting and CA control do not work]]
-* [[CameraProfileMissing|Camera Profiles are missing]]
 
 == How-To ==
 [[Update Lens Database]]
