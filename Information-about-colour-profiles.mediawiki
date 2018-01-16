@@ -1,4 +1,4 @@
-== Color Profile support ==
+= Color Profile support =
 
 Rawstudio supports DCP and ICC profiles, but with the strongest focus on DCP profiles. DCP profiles have a series of advantages over ICC. If you are interested in a more detailed description, look here.
 
