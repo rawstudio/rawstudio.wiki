@@ -4,7 +4,7 @@ Rawstudio supports DCP and ICC profiles, but with the strongest focus on DCP pro
 
 = Adding more profiles =
 
-You can add your own profiles, by copying additional profiles into ''<home>/.rawstudio/profiles''. You might have to tell your operating system to show hidden files, since a lot of operating systems doesn’t do that by default. Also the first time, you will have to create the ''profiles'' folder yourself.
+You can add your own profiles, by copying additional profiles into ''~/.rawstudio/profiles''. You might have to tell your operating system to show hidden files, since a lot of operating systems doesn’t do that by default. Also the first time, you will have to create the ''profiles'' folder yourself.
 
 You can arrange your profiles in folders – Rawstudio will recurse through all of them and add all profiles found. Once they are added, they can be accessed through the profile menus in the "Tools" section.
 
